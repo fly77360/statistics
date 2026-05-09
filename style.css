@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Pretendard, sans-serif;
+  background: #fdfbf5;
+  color: #111827;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.page-title h1 {
+  font-size: 48px;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.page-title p {
+  color: #6b7280;
+  font-size: 18px;
+}
+
+.container {
+  flex-direction: column;
+  align-items: center;
+
+  max-width: 1100px;
+  margin: auto;
+  padding: 70px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.right-section {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+
+.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 30px;
+  padding: 35px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+.card h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #6b7280;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+.progress-group {
+  margin-bottom: 20px;
+}
+
+.progress-title {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 14px;
+  background: #eceff4;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.math {
+  width: 85%;
+  background: linear-gradient(to right, #4f46e5, #818cf8);
+}
+
+.english {
+  width: 60%;
+  background: linear-gradient(to right, #7c3aed, #c084fc);
+}
+
+.science {
+  width: 75%;
+  background: linear-gradient(to right, #06b6d4, #67e8f9);
+}
+
+.social {
+  width: 45%;
+  background: linear-gradient(to right, #f59e0b, #fcd34d);
+}
+
+.weekly-chart {
+  width: 100%;
+  height: 260px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.chart-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.chart-bar {
+  width: 100%;
+  border-radius: 16px 16px 0 0;
+  background: linear-gradient(to top, #4f46e5, #a5b4fc);
+}
+
+.chart-item span {
+  color: #4b5563;
+  font-weight: 600;
+}
+
+.mini-chart {
+  height: 150px;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.bar {
+  flex: 1;
+  background: linear-gradient(to top, #4f46e5, #a5b4fc);
+  border-radius: 12px 12px 0 0;
+}
+
+.mon { height: 50px; }
+.tue { height: 90px; }
+.wed { height: 40px; }
+.thu { height: 120px; }
+.fri { height: 70px; }
+.sat { height: 140px; }
+.sun { height: 100px; }
+
+.goal-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: conic-gradient(#4f46e5 82%, #e5e7eb 0%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: bold;
+  color: #111827;
+  margin: auto;
+}
+
+ul {
+  list-style: none;
+}
+
+ul li {
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+  color: #374151;
+}
